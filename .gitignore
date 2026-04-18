@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.next/
+node_modules/
+dist/
+build/
+coverage/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.log
+.env
+backend/data/
+
